@@ -11,6 +11,7 @@ payload:
   - DOMAIN-SUFFIX,my.microsoftpersonalcontent.com
   - DOMAIN-SUFFIX,stream-1.miraiemby.com
   - DOMAIN-SUFFIX,qzz.io
+  - DOMAIN-SUFFIX,emby.yun
   - DOMAIN-SUFFIX,lyezi.cc
 
   # =========================
@@ -22,3 +23,5 @@ payload:
   - DOMAIN-KEYWORD,hka-emby
   - DOMAIN-KEYWORD,xn--9kqz23b19z
   - DOMAIN-SUFFIX,inkar-suki.codethink.cn
+  - DOMAIN-SUFFIX,api.rua.chat
+  - DOMAIN-SUFFIX,api.futureppo.top
